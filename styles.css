@@ -198,6 +198,8 @@ footer.site .row { display: flex; justify-content: space-between; gap: 16px; fle
 .chip { font-size: 12px; color: var(--ink); background: var(--soft); border: 1px solid var(--line); border-radius: 4px; padding: 3px 9px; }
 .sample-sub { font-size: 15px; margin: 24px 0 10px; color: var(--ink); }
 .excerpt-caption { font-size: 12px; color: var(--muted); margin: 8px 0 0; }
+.outline-table.mod-table td:first-child { width: 116px; }
+.outline-table.mod-table td:last-child { width: 128px; }
 .outline-table.compare td:first-child { width: 118px; }
 .outline-table.compare td:last-child { width: auto; color: var(--ink); font-size: 14px; }
 .sample-cta { margin-top: 36px; padding: 24px 26px; background: var(--soft); border: 1px solid var(--line); border-radius: 6px; }
@@ -237,7 +239,9 @@ footer.site .row { display: flex; justify-content: space-between; gap: 16px; fle
   .outline-table.wide-last td:nth-child(2),
   .outline-table.wide-last td:last-child,
   .outline-table.compare td:first-child,
-  .outline-table.compare td:last-child {
+  .outline-table.compare td:last-child,
+  .outline-table.mod-table td:first-child,
+  .outline-table.mod-table td:last-child {
     display: block; width: auto; white-space: normal; padding: 0; border: 0;
     font-size: 13.5px; line-height: 1.65; color: var(--ink);
   }
