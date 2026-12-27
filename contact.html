@@ -13,8 +13,7 @@
 <meta property="og:description" content="上海 · 企业内训师 / 培训运营（L&D）。邮件联系、在线留言或下载脱敏公开版简历。">
 <meta property="og:image" content="https://nickiechen.github.io/assets/og-cover.png">
 <meta name="twitter:card" content="summary_large_image">
-<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
-<link rel="stylesheet" href="styles.css?v=f1afe79f">
+<link rel="stylesheet" href="styles.css?v=7da1bc4f">
 </head>
 <body>
 <header class="site">
@@ -38,7 +37,7 @@
     <p class="eyebrow">联系</p>
     <h1>聊聊培训、岗位，或一次具体的合作。</h1>
     <p>上海 · 企业内训师 / 培训运营（L&amp;D）。欢迎通过邮件或在线留言与我联系，来信通常会在一个工作日内回复。</p>
-    <p class="intent">求职意向：上海 · 企业内训师 / 培训运营（L&D） · 一周内可到岗</p>
+    <p class="intent">求职意向：上海 · 企业内训师 / 培训运营（L&D） · <span style="white-space:nowrap">一周内可到岗</span></p>
   </div>
 
   <div class="contact-grid">
@@ -57,14 +56,23 @@
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_template" value="table">
         <input class="honey" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <div class="form-row"><label for="name">称呼</label><input id="name" name="name" type="text" required placeholder="怎么称呼您"></div>
-        <div class="form-row"><label for="email">您的邮箱</label><input id="email" name="email" type="email" required placeholder="用于回复您"></div>
-        <div class="form-row"><label for="topic">来意</label><input id="topic" name="topic" type="text" placeholder="岗位沟通 / 培训合作 / 其他"></div>
-        <div class="form-row"><label for="message">留言</label><textarea id="message" name="message" required placeholder="简单说说背景与需求"></textarea></div>
+        <div class="form-row"><label for="name">怎么称呼您</label><input id="name" name="name" type="text" required placeholder="您的称呼（如：王老师 / 李女士）"></div>
+        <div class="form-row"><label for="contact">联系方式（邮箱或微信均可）</label><input id="contact" name="contact" type="text" required placeholder="填邮箱或微信号都可以，方便我回复你"></div>
+        <div class="form-row">
+          <label for="topic">来意</label>
+          <div class="topic-chips">
+            <button type="button" class="topic-chip active" data-value="企业内训师岗位">企业内训师岗位</button>
+            <button type="button" class="topic-chip" data-value="培训主管 / 培训运营岗位">培训主管 / 培训运营岗</button>
+            <button type="button" class="topic-chip" data-value="课程开发合作">课程开发合作</button>
+            <button type="button" class="topic-chip" data-value="其他">其他</button>
+          </div>
+          <input id="topic" name="topic" type="text" value="企业内训师岗位" placeholder="点击上方选项，或直接填写来意">
+        </div>
+        <div class="form-row"><label for="message">留言</label><textarea id="message" name="message" required placeholder="例如：我们在招销售方向内训师，主要负责新人训与课程体系搭建……"></textarea></div>
         <button class="btn" type="submit">发送留言</button>
       </form>
       <p id="form-status" class="form-note" role="status" aria-live="polite"></p>
-      <p class="form-note">表单由免费静态表单服务转发到上方邮箱，并启用蜜罐字段拦截机器人。</p>
+      <p class="form-note">你的留言与联系方式仅用于本次工作沟通。若在线提交遇到网络问题，可直接发邮件至左侧邮箱。</p>
     </div>
   </div>
 </main>
@@ -75,6 +83,6 @@
     <span>邮箱：<a href="mailto:jia_475260019@qq.com">jia_475260019@qq.com</a> · 上海</span>
   </div>
 </footer>
-<script src="main.js?v=b1c53e4d"></script>
+<script src="main.js?v=2778e79b"></script>
 </body>
 </html>

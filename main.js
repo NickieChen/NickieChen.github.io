@@ -11,6 +11,25 @@
 })();
 
 (function () {
+  var chips = document.querySelectorAll(".topic-chip");
+  var topicInput = document.getElementById("topic");
+  if (!chips.length || !topicInput) return;
+  function syncActive() {
+    for (var j = 0; j < chips.length; j++) {
+      if (chips[j].getAttribute("data-value") === topicInput.value) chips[j].classList.add("active");
+      else chips[j].classList.remove("active");
+    }
+  }
+  for (var i = 0; i < chips.length; i++) {
+    chips[i].addEventListener("click", function () {
+      topicInput.value = this.getAttribute("data-value");
+      syncActive();
+    });
+  }
+  topicInput.addEventListener("input", syncActive);
+})();
+
+(function () {
   var form = document.getElementById("contact-form");
   if (!form) return;
   var status = document.getElementById("form-status");
@@ -33,7 +52,7 @@
       return;
     }
 
-    payload._subject = "来自个人网站的留言";
+    payload._subject = "【网站留言】" + (payload.topic || "合作沟通") + " - " + (payload.name || "访客");
     payload._template = "table";
 
     fetch(endpoint, {
