@@ -439,37 +439,3 @@ footer.site .row { display: flex; justify-content: space-between; gap: 16px; fle
 /* 培训主管 / 培训经理 / 多分支 —— 琥珀 */
 .case-role[data-role="mgmt"] { color: #8A5A16; background: #F7EEDF; border-color: #EBDCC2; }
 .case-takeaway { margin: 0 0 16px; }
-
-
-/* Contact: communication promise block */
-.promise-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.promise-card {
-  background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
-  padding: 20px 22px;
-}
-.promise-card h3 { font-size: 15px; margin-bottom: 8px; color: var(--ink); }
-.promise-card p { margin: 0; font-size: 13.5px; line-height: 1.8; color: var(--muted); }
-.promise-card strong { color: var(--accent); font-weight: 600; }
-
-.ask-box {
-  margin-top: 16px; padding: 20px 24px; background: #F1F7FB; border-radius: 6px;
-  display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
-}
-.ask-text h3 { font-size: 15px; margin-bottom: 6px; color: var(--ink); }
-.ask-text p { margin: 0; font-size: 13.5px; line-height: 1.8; color: var(--ink); }
-.ask-text strong { color: var(--accent); font-weight: 600; }
-.ask-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-.ask-actions .btn { white-space: nowrap; }
-.ask-wechat {
-  font-size: 13px; color: var(--muted); border-left: 1px solid var(--line);
-  padding-left: 12px; white-space: nowrap;
-}
-
-@media (max-width: 760px) {
-  .promise-grid { grid-template-columns: 1fr; gap: 12px; }
-  .promise-card { padding: 18px 20px; }
-  .ask-box { padding: 18px 20px; gap: 16px; }
-  .ask-actions { width: 100%; }
-  .ask-actions .btn { flex: 1; text-align: center; }
-  .ask-wechat { border-left: 0; padding-left: 0; width: 100%; }
-}
