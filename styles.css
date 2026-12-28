@@ -439,3 +439,67 @@ footer.site .row { display: flex; justify-content: space-between; gap: 16px; fle
 /* 培训主管 / 培训经理 / 多分支 —— 琥珀 */
 .case-role[data-role="mgmt"] { color: #8A5A16; background: #F7EEDF; border-color: #EBDCC2; }
 .case-takeaway { margin: 0 0 16px; }
+
+
+/* Home: three delivery capabilities */
+.deliver-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.deliver-card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+  padding: 22px 24px; position: relative;
+}
+.deliver-no {
+  display: inline-block; font-size: 12px; font-weight: 600; color: var(--accent);
+  background: var(--soft); padding: 1px 8px; border-radius: 3px; margin-bottom: 10px;
+  letter-spacing: .04em;
+}
+.deliver-card h3 { font-size: 18px; margin-bottom: 8px; }
+.deliver-card p { margin: 0 0 12px; font-size: 14px; line-height: 1.8; color: var(--ink); }
+.deliver-proof {
+  font-size: 12.5px; color: var(--accent); border-top: 1px solid var(--line);
+  padding-top: 10px; line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+  .deliver-grid { grid-template-columns: 1fr; gap: 12px; }
+  .deliver-card { padding: 20px 22px; }
+}
+
+
+/* Home: full delivery loop chain */
+.chain-block {
+  margin-top: 20px; padding: 22px 24px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 6px;
+}
+.chain-label {
+  display: inline-block; font-size: 12px; font-weight: 600; color: var(--accent);
+  background: var(--soft); padding: 1px 8px; border-radius: 3px; margin-bottom: 14px;
+  letter-spacing: .04em;
+}
+.chain { list-style: none; margin: 0; padding: 0; display: flex; gap: 10px; flex-wrap: wrap; }
+.chain li {
+  flex: 1 1 0; min-width: 128px; position: relative;
+  background: var(--soft); border-radius: 4px; padding: 11px 13px;
+}
+.chain li b { display: block; font-size: 13.5px; color: var(--ink); margin-bottom: 2px; font-weight: 600; }
+.chain li span { font-size: 12px; color: var(--muted); }
+.chain li:not(:last-child)::after {
+  content: "›"; position: absolute; right: -8px; top: 50%; transform: translateY(-50%);
+  color: var(--muted); font-size: 15px; z-index: 1;
+}
+.chain-scope {
+  margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--line);
+  font-size: 13.5px; line-height: 1.8; color: var(--ink);
+}
+.chain-scope b { color: var(--accent); font-weight: 600; }
+
+@media (max-width: 760px) {
+  .chain-block { padding: 20px 18px; }
+  .chain { flex-direction: column; gap: 8px; }
+  .chain li { min-width: 0; padding: 10px 13px 10px 32px; }
+  .chain li::before {
+    content: "›"; position: absolute; left: 13px; top: 50%; transform: translateY(-50%);
+    color: var(--muted); font-size: 15px;
+  }
+  .chain li:not(:last-child)::after { content: none; }
+  .chain-scope { font-size: 13px; }
+}
