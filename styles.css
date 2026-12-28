@@ -546,3 +546,49 @@ footer.site .row { display: flex; justify-content: space-between; gap: 16px; fle
   .sample-link b { font-size: 13.5px; }
   .sample-link span { font-size: 12px; }
 }
+
+
+/* Home: featured case as a full-width horizontal card */
+.case-feature {
+  display: grid; grid-template-columns: 1.55fr 1fr; gap: 28px; align-items: start;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+  padding: 22px 26px;
+}
+.case-feature-main h3 { font-size: 18px; margin-bottom: 8px; }
+.case-feature-main h3 a { color: inherit; text-decoration: none; }
+.case-feature-main h3 a:hover { color: var(--accent); }
+.case-feature-main p { margin: 0 0 10px; font-size: 14px; line-height: 1.8; color: var(--ink); }
+.case-feature-main .card-value { margin: 10px 0 0; }
+.case-feature-side {
+  display: flex; flex-direction: column; gap: 7px;
+  border-left: 1px solid var(--line); padding-left: 24px;
+}
+.case-feature-side .metric {
+  font-size: 12.5px; color: var(--accent); background: var(--soft);
+  padding: 4px 10px; border-radius: 3px; text-align: center;
+}
+
+/* Home: sample index as a single row of links */
+.sample-links {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;
+}
+.sample-links a {
+  display: block; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 6px; padding: 13px 15px; color: var(--ink); text-decoration: none;
+}
+.sample-links a:hover { border-color: var(--accent); text-decoration: none; }
+.sample-links b { display: block; font-size: 13.5px; margin-bottom: 2px; font-weight: 600; }
+.sample-links span { font-size: 12px; color: var(--muted); }
+
+/* Fit table with two columns */
+.fit-table.two-col td:first-child { width: 30%; }
+.fit-table.two-col td:last-child { width: auto; white-space: normal; }
+
+@media (max-width: 760px) {
+  .case-feature { grid-template-columns: 1fr; gap: 16px; padding: 18px 20px; }
+  .case-feature-side { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; padding-top: 14px; }
+  .sample-links { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .sample-links a { padding: 11px 13px; }
+  .fit-table.two-col td:first-child { width: auto; }
+}
